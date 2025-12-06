@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baseline Nurse Staffing | Premier Clinical Talent for West LA</title>
+    <meta name="description" content="Elite nursing staffing for Beverly Hills, Santa Monica, and West LA. Specializing in aesthetic, recovery, and concierge medical placement.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        baseline: {
+                            gold: '#C5A059',
+                            goldlight: '#E5C585',
+                            navy: '#0F172A',
+                            slate: '#334155',
+                            cream: '#F9F9F7'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Styles for subtle elegance */
+        .hero-pattern {
+            background-color: #0F172A;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C5A059' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Form input focus states for premium feel */
+        input:focus, select:focus, textarea:focus {
+            box-shadow: 0 0 0 2px rgba(197, 160, 89, 0.2);
+            border-color: #C5A059;
+        }
+    </style>
+</head>
+<body class="font-sans text-baseline-slate bg-baseline-cream antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <i data-lucide="activity" class="h-8 w-8 text-baseline-gold"></i>
+                    <span class="font-serif text-2xl font-bold text-baseline-navy tracking-wide">BASELINE</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#expertise" class="text-sm font-medium hover:text-baseline-gold transition-colors">Expertise</a>
+                    <a href="#facilities" class="text-sm font-medium hover:text-baseline-gold transition-colors">For Facilities</a>
+                    <a href="#talent" class="text-sm font-medium hover:text-baseline-gold transition-colors">For Talent</a>
+                    <a href="#reviews" class="text-sm font-medium hover:text-baseline-gold transition-colors">Reviews</a>
+                    <a href="#contact" class="px-6 py-2.5 bg-baseline-navy text-white text-sm font-medium rounded-full hover:bg-baseline-gold transition-colors duration-300 shadow-lg shadow-baseline-navy/20">
+                        Request Staffing
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-baseline-navy hover:text-baseline-gold focus:outline-none" aria-label="Open menu">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="#expertise" class="block px-3 py-3 text-base font-medium hover:bg-gray-50 hover:text-baseline-gold rounded-md">Expertise</a>
+                <a href="#facilities" class="block px-3 py-3 text-base font-medium hover:bg-gray-50 hover:text-baseline-gold rounded-md">For Facilities</a>
+                <a href="#talent" class="block px-3 py-3 text-base font-medium hover:bg-gray-50 hover:text-baseline-gold rounded-md">For Talent</a>
+                <a href="#contact" class="block mt-4 px-3 py-3 text-center bg-baseline-navy text-white rounded-md font-medium">Request Staffing</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden hero-pattern">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-baseline-navy/95 z-10"></div>
+        <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-baseline-gold font-medium tracking-[0.2em] text-sm uppercase mb-4 fade-in-up" style="animation-delay: 0.1s;">West LA • Santa Monica • Beverly Hills</h2>
+            <h1 class="text-5xl md:text-7xl font-serif font-bold text-white mb-6 leading-tight fade-in-up" style="animation-delay: 0.2s;">
+                Where Clinical Excellence <br/> Meets <span class="text-baseline-gold italic">Concierge Care</span>.
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-300 font-light fade-in-up" style="animation-delay: 0.3s;">
+                Baseline Nurse Staffing specializes in providing discreet, elite-tier nursing talent for aesthetic practices, private recovery, and luxury healthcare facilities.
+            </p>
+            <div class="mt-10 flex justify-center gap-4 fade-in-up" style="animation-delay: 0.4s;">
+                <button onclick="toggleForm('facility'); document.getElementById('contact').scrollIntoView()" class="px-8 py-3 bg-baseline-gold text-white font-medium rounded-full hover:bg-white hover:text-baseline-navy transition-all duration-300 shadow-lg shadow-baseline-gold/20">
+                    Find Talent
+                </button>
+                <button onclick="toggleForm('nurse'); document.getElementById('contact').scrollIntoView()" class="px-8 py-3 border border-white/30 text-white font-medium rounded-full hover:bg-white/10 transition-all duration-300 backdrop-blur-sm">
+                    Join Baseline
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- UVP / Expertise Section -->
+    <section id="expertise" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-baseline-navy mb-4">The Baseline Standard</h2>
+                <div class="h-1 w-20 bg-baseline-gold mx-auto"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+                    We understand that in the Platinum Triangle, medical skills are just the starting point. Our rigorous vetting process prioritizes discretion, emotional intelligence, and impeccable presentation.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Feature 1 -->
+                <div class="p-8 bg-baseline-cream rounded-2xl hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
+                    <div class="w-14 h-14 bg-baseline-navy text-baseline-gold rounded-full flex items-center justify-center mb-6 group-hover:bg-baseline-gold group-hover:text-white transition-colors">
+                        <i data-lucide="shield-check" class="h-7 w-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-baseline-navy mb-3">Concierge Vetted</h3>
+                    <p class="text-gray-600 leading-relaxed">Every nurse is evaluated not only for clinical expertise but also for their ability to thrive in high-end, service-oriented environments.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-8 bg-baseline-cream rounded-2xl hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
+                    <div class="w-14 h-14 bg-baseline-navy text-baseline-gold rounded-full flex items-center justify-center mb-6 group-hover:bg-baseline-gold group-hover:text-white transition-colors">
+                        <i data-lucide="sparkles" class="h-7 w-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-baseline-navy mb-3">Aesthetic & Recovery Focus</h3>
+                    <p class="text-gray-600 leading-relaxed">Specialized talent for MedSpas, plastic surgery centers, and private-duty post-operative recovery.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-8 bg-baseline-cream rounded-2xl hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
+                    <div class="w-14 h-14 bg-baseline-navy text-baseline-gold rounded-full flex items-center justify-center mb-6 group-hover:bg-baseline-gold group-hover:text-white transition-colors">
+                        <i data-lucide="clock" class="h-7 w-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-baseline-navy mb-3">Rapid & Discreet</h3>
+                    <p class="text-gray-600 leading-relaxed">Whether you need a last-minute surgical scrub or a private-duty nurse for a VIP client, we deploy talent swiftly and confidentially.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Split Section: Facilities -->
+    <section id="facilities" class="py-24 bg-baseline-navy text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2">
+                    <div class="inline-block px-3 py-1 border border-baseline-gold text-baseline-gold text-xs font-bold tracking-wider uppercase mb-4 rounded-full">For Healthcare Facilities</div>
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold mb-6">Staffing, Elevated.</h2>
+                    <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+                        Your patients demand the best—your staffing partner should reflect that excellence. We serve surgery centers, private practices, and luxury MedSpas in Beverly Hills, Century City, and Santa Monica.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-start">
+                            <i data-lucide="lock" class="h-6 w-6 text-baseline-gold mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-300">Strict NDA compliance and privacy training.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="user-check" class="h-6 w-6 text-baseline-gold mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-300">Impeccable presentation and bedside manner.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="award" class="h-6 w-6 text-baseline-gold mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-300">RNs, LVNs, and MAs specializing in plastics and aesthetics.</span>
+                        </li>
+                    </ul>
+
+                    <button onclick="toggleForm('facility')" class="bg-baseline-gold hover:bg-white hover:text-baseline-navy text-white px-8 py-3 rounded-full font-medium transition-colors duration-300">
+                        Request a Consultation
+                    </button>
+                </div>
+                <div class="lg:w-1/2 relative">
+                    <!-- Abstract representation of premium medical chart/clipboard -->
+                    <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/10 relative overflow-hidden">
+                        <div class="absolute top-0 right-0 bg-baseline-gold text-white text-xs px-3 py-1 font-bold rounded-bl-lg">VERIFIED</div>
+                        <div class="flex items-center gap-4 mb-6 border-b border-white/10 pb-6">
+                            <div class="bg-green-500/20 text-green-400 p-2 rounded-lg">
+                                <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Candidate #8492</h4>
+                                <p class="text-sm text-gray-400">Specialty: PACU / Cosmetic Surgery</p>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-2 text-sm text-gray-300">
+                                <i data-lucide="check" class="w-4 h-4 text-baseline-gold"></i> ACLS Certified
+                            </div>
+                            <div class="flex items-center gap-2 text-sm text-gray-300">
+                                <i data-lucide="check" class="w-4 h-4 text-baseline-gold"></i> 10+ Years Experience
+                            </div>
+                            <div class="flex items-center gap-2 text-sm text-gray-300">
+                                <i data-lucide="check" class="w-4 h-4 text-baseline-gold"></i> Concierge/Private Duty Exp.
+                            </div>
+                        </div>
+                        <div class="mt-8 pt-6 border-t border-white/10 text-xs text-gray-500 italic">
+                            *Profile anonymized for privacy
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Split Section: Talent -->
+    <section id="talent" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row-reverse items-center gap-16">
+                <div class="lg:w-1/2">
+                    <div class="inline-block px-3 py-1 bg-baseline-cream border border-gray-200 text-baseline-navy text-xs font-bold tracking-wider uppercase mb-4 rounded-full">For Nurses & MAs</div>
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold text-baseline-navy mb-6">Work with the Best.</h2>
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                        You are more than just a license number. Join an agency that values your expertise and connects you with premier facilities in Los Angeles. We offer per diem flexibility and permanent placement opportunities.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 mb-10">
+                        <div class="border-l-2 border-baseline-gold pl-4">
+                            <h4 class="font-bold text-baseline-navy text-xl">Top Rates</h4>
+                            <p class="text-sm text-gray-500">Industry-leading compensation.</p>
+                        </div>
+                        <div class="border-l-2 border-baseline-gold pl-4">
+                            <h4 class="font-bold text-baseline-navy text-xl">Flexibility</h4>
+                            <p class="text-sm text-gray-500">Control your own schedule.</p>
+                        </div>
+                        <div class="border-l-2 border-baseline-gold pl-4">
+                            <h4 class="font-bold text-baseline-navy text-xl">Prime Locations</h4>
+                            <p class="text-sm text-gray-500">Santa Monica to Beverly Hills.</p>
+                        </div>
+                        <div class="border-l-2 border-baseline-gold pl-4">
+                            <h4 class="font-bold text-baseline-navy text-xl">Support</h4>
+                            <p class="text-sm text-gray-500">24/7 clinical assistance.</p>
+                        </div>
+                    </div>
+
+                    <button onclick="toggleForm('nurse')" class="bg-baseline-navy hover:bg-baseline-gold text-white px-8 py-3 rounded-full font-medium transition-colors duration-300 shadow-lg shadow-baseline-navy/20">
+                        Apply Now
+                    </button>
+                </div>
+                <div class="lg:w-1/2">
+                    <!-- Updated Job Board Graphic -->
+                    <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 shadow-inner">
+                        <div class="mb-4 flex items-center justify-between">
+                            <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">Current Opportunities</span>
+                            <span class="text-xs text-green-600 font-medium flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span> Live Feed</span>
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <!-- Job 1 -->
+                            <div class="flex items-center justify-between p-4 bg-white rounded-lg shadow-sm border border-gray-100 hover:border-baseline-gold transition-colors cursor-pointer">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-xs">SM</div>
+                                    <div>
+                                        <h5 class="font-bold text-baseline-navy text-sm">Santa Monica Surgery Ctr</h5>
+                                        <p class="text-xs text-gray-500">PACU • 07:00 - 15:00</p>
+                                    </div>
+                                </div>
+                                <span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs font-bold">$ High Rate</span>
+                            </div>
+                            
+                            <!-- Job 2 -->
+                            <div class="flex items-center justify-between p-4 bg-white rounded-lg shadow-sm border border-gray-100 hover:border-baseline-gold transition-colors cursor-pointer">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-full bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-xs">BH</div>
+                                    <div>
+                                        <h5 class="font-bold text-baseline-navy text-sm">Private Duty (VIP)</h5>
+                                        <p class="text-xs text-gray-500">RN • 12hr Shift</p>
+                                    </div>
+                                </div>
+                                <span class="bg-baseline-gold text-white px-2 py-1 rounded text-xs font-bold">$ Premium</span>
+                            </div>
+
+                             <!-- Job 3 -->
+                             <div class="flex items-center justify-between p-4 bg-white rounded-lg shadow-sm border border-gray-100 opacity-75">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center font-bold text-xs">CC</div>
+                                    <div>
+                                        <h5 class="font-bold text-baseline-navy text-sm">Century City MedSpa</h5>
+                                        <p class="text-xs text-gray-500">Injector • Part Time</p>
+                                    </div>
+                                </div>
+                                <span class="text-gray-400 font-bold text-xs uppercase border border-gray-200 px-2 py-1 rounded">Filled</span>
+                            </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Success Stories (New) -->
+    <section id="reviews" class="py-20 bg-baseline-cream border-t border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-serif font-bold text-center text-baseline-navy mb-12">Trusted by the Elite</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex gap-1 text-baseline-gold mb-4">
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"We needed a discreet, highly skilled RN for a celebrity client recovering from surgery. Baseline provided a candidate within 2 hours who was professional, polished, and signed our NDA without hesitation."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-500"><i data-lucide="user" class="w-5 h-5"></i></div>
+                        <div>
+                            <p class="font-bold text-baseline-navy text-sm">Director of Nursing</p>
+                            <p class="text-xs text-gray-500">Beverly Hills Surgical Institute</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex gap-1 text-baseline-gold mb-4">
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"I've worked with many agencies, but Baseline understands the aesthetic market differently. The facilities are beautiful, the pay is top-tier, and the team actually supports you."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-500"><i data-lucide="user" class="w-5 h-5"></i></div>
+                        <div>
+                            <p class="font-bold text-baseline-navy text-sm">Sarah J., RN</p>
+                            <p class="text-xs text-gray-500">PACU & Aesthetics</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Form Section -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-baseline-navy">Get in Touch</h2>
+                <p class="mt-4 text-gray-600">Select your path below to start the conversation.</p>
+            </div>
+
+            <!-- Toggle Buttons -->
+            <div class="flex justify-center mb-10">
+                <div class="bg-gray-100 p-1.5 rounded-full inline-flex border border-gray-200">
+                    <button id="btn-facility" onclick="toggleForm('facility')" class="px-8 py-3 rounded-full text-sm font-bold bg-white text-baseline-navy shadow-md transition-all">
+                        I am a Facility
+                    </button>
+                    <button id="btn-nurse" onclick="toggleForm('nurse')" class="px-8 py-3 rounded-full text-sm font-bold text-gray-500 hover:text-baseline-navy transition-all">
+                        I am a Nurse
+                    </button>
+                </div>
+            </div>
+
+            <!-- Form Container -->
+            <div class="bg-white p-8 md:p-12 rounded-3xl shadow-2xl shadow-gray-200/50 border border-gray-100 relative">
+                
+                <!-- Facility Form -->
+                <form id="form-facility" class="space-y-6 block">
+                    <h3 class="text-xl font-bold text-baseline-navy mb-6 flex items-center justify-between">
+                        Staffing Request
+                        <i data-lucide="building-2" class="text-baseline-gold w-6 h-6"></i>
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Facility Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none transition-all" placeholder="e.g. Beverly Hills Surgery Center" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Contact Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none transition-all" placeholder="Jane Doe" required>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Staffing Needs</label>
+                        <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none transition-all bg-white">
+                            <option>Per Diem / Temporary Coverage</option>
+                            <option>Permanent Placement</option>
+                            <option>Private Duty / Concierge</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none transition-all" placeholder="Tell us about your specific requirements..."></textarea>
+                    </div>
+                    
+                    <div class="flex items-center justify-between pt-4">
+                        <div class="flex items-center text-xs text-gray-400 gap-1">
+                             <i data-lucide="lock" class="w-3 h-3"></i> Secure SSL Transmission
+                        </div>
+                        <button type="submit" class="bg-baseline-navy text-white font-medium px-8 py-3 rounded-lg hover:bg-baseline-gold transition-colors duration-300 shadow-lg">Submit Request</button>
+                    </div>
+                </form>
+
+                <!-- Nurse Form (Hidden by default) -->
+                <form id="form-nurse" class="space-y-6 hidden">
+                    <h3 class="text-xl font-bold text-baseline-navy mb-6 flex items-center justify-between">
+                        Candidate Application
+                        <i data-lucide="stethoscope" class="text-baseline-gold w-6 h-6"></i>
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none transition-all" placeholder="John Smith" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">License Type</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none transition-all bg-white">
+                                <option>RN - Registered Nurse</option>
+                                <option>LVN - Licensed Vocational Nurse</option>
+                                <option>NP - Nurse Practitioner</option>
+                                <option>MA - Medical Assistant</option>
+                                <option>Surg Tech</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                         <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Primary Specialty</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none transition-all" placeholder="e.g. PACU, OR, MedSurg">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Years of Experience</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none transition-all bg-white">
+                                <option>1-2 Years</option>
+                                <option>3-5 Years</option>
+                                <option>5-10 Years</option>
+                                <option>10+ Years</option>
+                            </select>
+                        </div>
+                    </div>
+                   
+                    <div class="flex items-center justify-between pt-4">
+                        <div class="flex items-center text-xs text-gray-400 gap-1">
+                            <i data-lucide="lock" class="w-3 h-3"></i> Data Encrypted
+                        </div>
+                        <button type="submit" class="bg-baseline-gold text-white font-medium px-8 py-3 rounded-lg hover:bg-baseline-navy transition-colors duration-300 shadow-lg">Start Application</button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-baseline-navy text-white pt-16 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center gap-2 mb-6">
+                        <i data-lucide="activity" class="h-6 w-6 text-baseline-gold"></i>
+                        <span class="font-serif text-2xl font-bold tracking-wide">BASELINE</span>
+                    </div>
+                    <p class="text-gray-400 max-w-sm mb-6 leading-relaxed">
+                        Setting the standard for clinical staffing in Southern California's most prestigious communities. Where excellence meets exclusivity.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-6 text-baseline-gold">Services</h4>
+                    <ul class="space-y-3 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Per Diem Staffing</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Permanent Placement</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Concierge Nursing</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Post-Op Recovery</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-6 text-baseline-gold">Contact</h4>
+                    <ul class="space-y-3 text-gray-400 text-sm">
+                        <li class="flex items-start gap-3"><i data-lucide="map-pin" class="w-4 h-4 mt-1 text-baseline-gold"></i> <span>Los Angeles, CA<br>Beverly Hills • Santa Monica</span></li>
+                        <li class="flex items-center gap-3"><i data-lucide="phone" class="w-4 h-4 text-baseline-gold"></i> (310) 555-0123</li>
+                        <li class="flex items-center gap-3"><i data-lucide="mail" class="w-4 h-4 text-baseline-gold"></i> info@baselinenursestaffing.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <div class="mb-4 md:mb-0">
+                    &copy; 2025 Baseline Nurse Staffing. All rights reserved.
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-white transition-colors">HIPAA Compliance</a>
+                    <a href="#" class="hover:text-white transition-colors">Equal Opportunity Employer</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Form Toggle Logic
+        function toggleForm(type) {
+            const formFacility = document.getElementById('form-facility');
+            const formNurse = document.getElementById('form-nurse');
+            const btnFacility = document.getElementById('btn-facility');
+            const btnNurse = document.getElementById('btn-nurse');
+
+            if (type === 'facility') {
+                formFacility.classList.remove('hidden');
+                formFacility.classList.add('block');
+                formNurse.classList.add('hidden');
+                formNurse.classList.remove('block');
+
+                // Button Styling
+                btnFacility.classList.add('bg-white', 'text-baseline-navy', 'shadow-md');
+                btnFacility.classList.remove('text-gray-500');
+                
+                btnNurse.classList.remove('bg-white', 'text-baseline-navy', 'shadow-md');
+                btnNurse.classList.add('text-gray-500');
+            } else {
+                formNurse.classList.remove('hidden');
+                formNurse.classList.add('block');
+                formFacility.classList.add('hidden');
+                formFacility.classList.remove('block');
+
+                // Button Styling
+                btnNurse.classList.add('bg-white', 'text-baseline-navy', 'shadow-md');
+                btnNurse.classList.remove('text-gray-500');
+
+                btnFacility.classList.remove('bg-white', 'text-baseline-navy', 'shadow-md');
+                btnFacility.classList.add('text-gray-500');
+            }
+        }
+
+        // Form Submission Mock
+        const forms = document.querySelectorAll('form');
+        forms.forEach(form => {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const btn = form.querySelector('button[type="submit"]');
+                const originalText = btn.innerText;
+                
+                btn.innerText = 'Transmitting Securely...';
+                btn.disabled = true;
+
+                setTimeout(() => {
+                    alert('Thank you. Your inquiry has been received by the Baseline concierge team. A specialist will contact you shortly.');
+                    btn.innerText = 'Sent Successfully';
+                    btn.classList.add('bg-green-600', 'text-white');
+                    form.reset();
+                    
+                    setTimeout(() => {
+                        btn.innerText = originalText;
+                        btn.disabled = false;
+                        btn.classList.remove('bg-green-600');
+                    }, 3000);
+                }, 1500);
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
